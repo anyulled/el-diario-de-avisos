@@ -1,11 +1,11 @@
 {
   "dependencies": {
-    "@ai-sdk/deepseek": "^3.0.89",
-    "@ai-sdk/google": "^4.0.124",
-    "@ai-sdk/groq": "^4.0.86",
-    "@ai-sdk/moonshotai": "^3.0.95",
-    "@ai-sdk/openai": "^4.0.122",
-    "@ai-sdk/react": "^4.0.183",
+    "@ai-sdk/deepseek": "^3.0.91",
+    "@ai-sdk/google": "^4.0.128",
+    "@ai-sdk/groq": "^4.0.88",
+    "@ai-sdk/moonshotai": "^3.0.97",
+    "@ai-sdk/openai": "^4.0.125",
+    "@ai-sdk/react": "^4.0.189",
     "@cerebras/cerebras_cloud_sdk": "^1.91.0",
     "@google/generative-ai": "^0.24.1",
     "@iarna/rtf-to-html": "^1.1.0",
