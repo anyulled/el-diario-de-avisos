@@ -6,7 +6,7 @@
     "@ai-sdk/moonshotai": "^3.0.97",
     "@ai-sdk/openai": "^4.0.125",
     "@ai-sdk/react": "^4.0.189",
-    "@cerebras/cerebras_cloud_sdk": "^1.91.0",
+    "@cerebras/cerebras_cloud_sdk": "^1.92.0",
     "@google/generative-ai": "^0.24.1",
     "@iarna/rtf-to-html": "^1.1.0",
     "@sentry/nextjs": "^11.20.0",
